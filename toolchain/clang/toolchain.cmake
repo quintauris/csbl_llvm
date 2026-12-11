@@ -6,6 +6,8 @@
 
 set(CMAKE_C_COMPILER_ID Clang)
 set(CMAKE_C_STANDARD 17)
+set(CMAKE_CXX_COMPILER_ID Clang)
+set(CMAKE_CXX_STANDARD 17)
 
 set(search_paths
     # Common macOS/Homebrew locations
@@ -25,6 +27,18 @@ find_program(
 
 find_program(
   CMAKE_C_COMPILER_LINKER
+  NAMES ld.lld lld
+  HINTS ${search_paths} REQUIRED
+  NO_DEFAULT_PATH)
+
+find_program(
+  CMAKE_CXX_COMPILER
+  NAMES clang++
+  HINTS ${search_paths} REQUIRED
+  NO_DEFAULT_PATH)
+
+find_program(
+  CMAKE_CXX_COMPILER_LINKER
   NAMES ld.lld lld
   HINTS ${search_paths} REQUIRED
   NO_DEFAULT_PATH)
