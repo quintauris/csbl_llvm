@@ -87,7 +87,7 @@ Now that our container is ready:
 ```
 CONTAINER ID   IMAGE                COMMAND       CREATED          STATUS          PORTS     NAMES
 ...
-036c0e133336   rvbl:llvm.clang         "/bin/bash"   42 seconds ago   Up 42 seconds             rvbl.llvm_clang
+036c0e133336   csbl:llvm.clang         "/bin/bash"   42 seconds ago   Up 42 seconds             csbl.llvm_clang
 ...
 ```
 
